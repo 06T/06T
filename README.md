@@ -56,10 +56,31 @@
       <p align="center">Discord moderation, community automation, giveaways, temporary voice rooms, and user-installable tools, with a web dashboard.</p>
     </td>
   </tr>
+</table>
+
+---
+
+<h2 align="center">Pinned Projects</h2>
+
+<table align="center">
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/06T/PondStart">PondStart</a></h3>
+      <p align="center">A customizable ASCII pond for every new tab, with animated wildlife, weather, seasonal effects, and smart shuffle.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/06T/Slowed-And-Reverb-Extension">S&amp;R Extension</a></h3>
       <p align="center">Browser audio controls for playback speed, reverb, bass, and volume, with presets and saved mixes.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/06T/MusicSuite">MusicSuite</a></h3>
+      <p align="center">A portable Windows music player and audio editor for slowed + reverb and nightcore, with speed and EQ controls, saved mixes, and WAV export.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/06T/DCordVouches">DCordVouches</a></h3>
+      <p align="center">A self-hosted vouch system for Discord.</p>
     </td>
   </tr>
 </table>
